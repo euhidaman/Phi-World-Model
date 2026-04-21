@@ -1,0 +1,66 @@
+# Claude Code internal files
+.claude/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# PyTorch model artifacts (large binaries)
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Datasets (too large for git)
+data/
+
+# WandB run logs
+wandb/
+.wandb/
+
+# Inference outputs and examples
+results/
+outputs/
+examples/
+
+# Logs
+*.log
+logs/
+
+# Testing / coverage
+.coverage
+.pytest_cache/
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
